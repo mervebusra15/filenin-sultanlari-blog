@@ -1,0 +1,372 @@
+/* İletişim Sayfası Düzeni */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.form-box {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(225, 29, 72, 0.08);
+    border: 1px solid #fecdd3;
+}
+
+.form-box h3 {
+    color: #e11d48;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e11d48;
+    padding-bottom: 8px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: #be123c;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #fecdd3;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: #fff1f2;
+    color: #1f2937;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #e11d48;
+    background-color: #ffffff;
+}
+
+.form-box button {
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.note-text {
+    font-size: 0.85rem;
+    color: #9f1239;
+    background-color: #fff1f2;
+    padding: 12px;
+    border-radius: 6px;
+    border-left: 3px solid #e11d48;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #e11d48;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    border-top: 4px solid #be123c;
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 768px) {
+    .site-header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .main-layout, .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filenin Sultanları | Bilgi ve İletişim Formu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #1f2937;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        /* Header & Navigasyon */
+        .site-header {
+            background-color: #e11d48;
+            color: #ffffff;
+            padding: 20px 0;
+            border-bottom: 4px solid #be123c;
+        }
+
+        .site-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .highlight {
+            color: #ffffff;
+            font-weight: 300;
+            border-bottom: 2px solid #ffffff;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 6px;
+            transition: all 0.3s;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: #ffffff;
+            color: #e11d48;
+        }
+
+        /* Ana İçerik ve Başlık */
+        .page-content {
+            margin-top: 30px;
+            margin-bottom: 50px;
+            flex: 1;
+        }
+
+        .page-title {
+            margin-bottom: 25px;
+            border-left: 5px solid #e11d48;
+            padding-left: 15px;
+        }
+
+        .page-title h2 {
+            color: #e11d48;
+        }
+
+        /* Form ve Bilgi Kartı Düzeni */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .form-box, .info-box {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(225, 29, 72, 0.1);
+            border: 1px solid #fecdd3;
+        }
+
+        .form-box h3, .info-box h3 {
+            color: #e11d48;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e11d48;
+            padding-bottom: 8px;
+        }
+
+        /* Form Elemanları */
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #be123c;
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #fecdd3;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            background-color: #fff1f2;
+            color: #1f2937;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #e11d48;
+            background-color: #ffffff;
+            box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.15);
+        }
+
+        .btn-submit {
+            display: block;
+            width: 100%;
+            background-color: #e11d48;
+            color: #ffffff;
+            border: none;
+            padding: 14px;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn-submit:hover {
+            background-color: #be123c;
+        }
+
+        /* Sağ Bilgi Kutusu */
+        .info-list {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .info-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #ffe4e6;
+        }
+
+        .info-list strong {
+            color: #be123c;
+        }
+
+        .note-box {
+            background-color: #fff1f2;
+            color: #9f1239;
+            padding: 12px;
+            border-radius: 6px;
+            border-left: 4px solid #e11d48;
+            font-size: 0.85rem;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: #e11d48;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: auto;
+            border-top: 4px solid #be123c;
+        }
+
+        @media (max-width: 768px) {
+            .site-header .container { flex-direction: column; gap: 15px; }
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1>🇹🇷 FİLENİN <span class="highlight">SULTANLARI</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Haberler</a></li>
+                    <li><a href="kadro.html">Oyuncu Kadrosu</a></li>
+                    <li><a href="iletisim.html" class="active">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <div class="page-title">
+            <h2>Bilgi ve İletişim Formu</h2>
+            <p>Filenin Sultanları hakkındaki sorularınızı, haber önerilerinizi veya destek mesajlarınızı bize iletin</p>
+        </div>
+
+        <div class="contact-grid">
+            <!-- Sol Taraf: Form Alanı -->
+            <div class="form-box">
+                <h3>Mesaj Gönderin</h3>
+                <form onsubmit="alert('Bilgi formunuz başarıyla gönderildi! Teşekkür ederiz.'); this.reset(); return false;">
+                    <div class="form-group">
+                        <label for="fullname">Adınız Soyadınız</label>
+                        <input type="text" id="fullname" placeholder="Örn: Zeynep Kaya" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-posta Adresiniz</label>
+                        <input type="email" id="email" placeholder="ornek@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic">Konu Seçiniz</label>
+                        <select id="topic">
+                            <option value="bilgi">Takım ve Maç Takvimi Hakkında Bilgi</option>
+                            <option value="oneri">Haber / Analiz Önerisi</option>
+                            <option value="destek">Taraftar Destek Mesajı</option>
+                            <option value="diger">Diğer Konular</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mesajınız / Sorunuz</label>
+                        <textarea id="message" rows="5" placeholder="Buraya yazabilirsiniz..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Formu Gönder</button>
+                </form>
+            </div>
+
+            <!-- Sağ Taraf: İletişim & Blog Bilgileri -->
+            <div class="info-box">
+                <h3>İletişim Bilgileri</h3>
+                <ul class="info-list">
+                    <li><strong>Editör Merkezi:</strong> İstanbul, Türkiye</li>
+                    <li><strong>E-posta:</strong> bilgi@fileninsultanlari.com</li>
+                    <li><strong>İçerik Türü:</strong> Voleybol Haberleri & Kadro Analizleri</li>
+                    <li><strong>Güncelleme:</strong> Haftalık Maç Sonrası</li>
+                </ul>
+                <div class="note-box">
+                    <strong>Bilgilendirme:</strong> Gönderdiğiniz sorular ve taraftar mesajları editör ekibimiz tarafından incelenerek en kısa sürede yanıtlanmaktadır.
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Filenin Sultanları Taraftar Bloğu • Türkiye Kadın Millî Voleybol Takımı</p>
+    </footer>
+
+</body>
+</html>
