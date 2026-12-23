@@ -14,7 +14,7 @@ Proje aşağıdaki temel dosyalardan oluşmaktadır:
 * `index.html` — Ana sayfa ve başarıların yer aldığı giriş ekranı.
 * `kadro.html` — Takım kadrosu ve başarıda rol oynayan isimlerin tanıtıldığı sayfa.
 * `style.css` — Tüm sayfaların tasarım ve stil kodlarını barındıran dosya.
-
+* `iletişim.html`— İletişim ve bilgi formu kodlarını barındıran dosya.
 
 
 ## 👩‍💻 Hazırlayan
