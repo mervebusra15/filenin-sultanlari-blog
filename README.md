@@ -15,16 +15,7 @@ Proje aşağıdaki temel dosyalardan oluşmaktadır:
 * `kadro.html` — Takım kadrosu ve başarıda rol oynayan isimlerin tanıtıldığı sayfa.
 * `style.css` — Tüm sayfaların tasarım ve stil kodlarını barındıran dosya.
 
-## 🛠️ Kurulum ve Çalıştırma
 
-Bu projeyi bilgisayarınızda çalıştırmak için herhangi bir sunucu kurulumuna gerek yoktur:
-
-1. Proje dosyalarını (`index.html`, `kadro.html`, `style.css`) bilgisayarınıza indirin veya klonlayın:
-   ```bash
-   git clone https://github.com
-   ```
-2. Klasörün içerisine girin.
-3. `index.html` dosyasına çift tıklayarak projeyi varsayılan web tarayıcınızda görüntüleyin.
 
 ## 👩‍💻 Hazırlayan
 
